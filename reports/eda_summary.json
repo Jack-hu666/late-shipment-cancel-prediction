@@ -1,0 +1,278 @@
+{
+  "n_orders_modeled": 29391,
+  "positive_rate": 0.08682930148684971,
+  "avg_gmv": 813.3790412030893,
+  "median_gmv": 440.6,
+  "positive_rate_by_split": {
+    "train": 0.08361375958123014,
+    "valid": 0.09702276707530648,
+    "test": 0.09455252918287937
+  },
+  "night_cancel_rate": 0.13817598533455544,
+  "day_cancel_rate": 0.0778758940344428,
+  "promo_cancel_rate": 0.08391167192429022,
+  "nonpromo_cancel_rate": 0.08718202967087449,
+  "backlog_zero_rate": 0.0820946553895987,
+  "backlog_high_rate": 0.38620689655172413,
+  "backlog_high_n": 145,
+  "backlog_one_rate": 0.14715947980835045,
+  "backlog_one_n": 1461,
+  "monthly": [
+    {
+      "month": "2024-01",
+      "orders": 1615,
+      "cancels": 134,
+      "cancel_rate": 0.08297213622291022,
+      "gmv": 1260832.9
+    },
+    {
+      "month": "2024-02",
+      "orders": 917,
+      "cancels": 78,
+      "cancel_rate": 0.08505997818974918,
+      "gmv": 776646.4
+    },
+    {
+      "month": "2024-03",
+      "orders": 1559,
+      "cancels": 116,
+      "cancel_rate": 0.07440667094291212,
+      "gmv": 1336577.9
+    },
+    {
+      "month": "2024-04",
+      "orders": 1487,
+      "cancels": 114,
+      "cancel_rate": 0.07666442501681238,
+      "gmv": 1237971.3
+    },
+    {
+      "month": "2024-05",
+      "orders": 1606,
+      "cancels": 137,
+      "cancel_rate": 0.08530510585305105,
+      "gmv": 1371623.4
+    },
+    {
+      "month": "2024-06",
+      "orders": 2151,
+      "cancels": 168,
+      "cancel_rate": 0.07810320781032078,
+      "gmv": 1776493.5
+    },
+    {
+      "month": "2024-07",
+      "orders": 1409,
+      "cancels": 139,
+      "cancel_rate": 0.09865152590489709,
+      "gmv": 1297801.7
+    },
+    {
+      "month": "2024-08",
+      "orders": 1500,
+      "cancels": 112,
+      "cancel_rate": 0.07466666666666667,
+      "gmv": 1167646.8
+    },
+    {
+      "month": "2024-09",
+      "orders": 1548,
+      "cancels": 135,
+      "cancel_rate": 0.0872093023255814,
+      "gmv": 1239144.6
+    },
+    {
+      "month": "2024-10",
+      "orders": 1630,
+      "cancels": 127,
+      "cancel_rate": 0.07791411042944785,
+      "gmv": 1298492.4
+    },
+    {
+      "month": "2024-11",
+      "orders": 2388,
+      "cancels": 196,
+      "cancel_rate": 0.08207705192629816,
+      "gmv": 1974587.4
+    },
+    {
+      "month": "2024-12",
+      "orders": 2060,
+      "cancels": 188,
+      "cancel_rate": 0.0912621359223301,
+      "gmv": 1675198.3
+    },
+    {
+      "month": "2025-01",
+      "orders": 1526,
+      "cancels": 145,
+      "cancel_rate": 0.09501965923984272,
+      "gmv": 1241339.4
+    },
+    {
+      "month": "2025-02",
+      "orders": 1013,
+      "cancels": 93,
+      "cancel_rate": 0.09180651530108588,
+      "gmv": 777401.7
+    },
+    {
+      "month": "2025-03",
+      "orders": 1842,
+      "cancels": 184,
+      "cancel_rate": 0.0998914223669924,
+      "gmv": 1398274.6
+    },
+    {
+      "month": "2025-04",
+      "orders": 1394,
+      "cancels": 154,
+      "cancel_rate": 0.11047345767575323,
+      "gmv": 1114268.8
+    },
+    {
+      "month": "2025-05",
+      "orders": 1652,
+      "cancels": 155,
+      "cancel_rate": 0.09382566585956416,
+      "gmv": 1337213.1
+    },
+    {
+      "month": "2025-06",
+      "orders": 2094,
+      "cancels": 177,
+      "cancel_rate": 0.08452722063037249,
+      "gmv": 1624509.2
+    }
+  ],
+  "by_category": [
+    {
+      "product_category": "奢侈品",
+      "mean": 0.17314246762099522,
+      "count": 1467
+    },
+    {
+      "product_category": "潮鞋",
+      "mean": 0.10187481400654697,
+      "count": 10081
+    },
+    {
+      "product_category": "潮玩",
+      "mean": 0.08392407957923623,
+      "count": 4373
+    },
+    {
+      "product_category": "数码3C",
+      "mean": 0.06982703395259449,
+      "count": 3122
+    },
+    {
+      "product_category": "服饰",
+      "mean": 0.06946805926645616,
+      "count": 4117
+    },
+    {
+      "product_category": "球鞋配件",
+      "mean": 0.06874500399680256,
+      "count": 1251
+    },
+    {
+      "product_category": "运动装备",
+      "mean": 0.06748726655348047,
+      "count": 2356
+    },
+    {
+      "product_category": "美妆",
+      "mean": 0.05907012195121951,
+      "count": 2624
+    }
+  ],
+  "missing_top": [
+    {
+      "feature": "seller_days_since_last_order",
+      "missing_rate": 0.1947875199891123
+    }
+  ],
+  "corr_top": [
+    {
+      "feature": "seller_cancel_rate_all",
+      "corr_with_label": 0.2580378672704788
+    },
+    {
+      "feature": "seller_cancel_rate_90d",
+      "corr_with_label": 0.2567174141011955
+    },
+    {
+      "feature": "seller_cancel_cnt_90d",
+      "corr_with_label": 0.22032862893617988
+    },
+    {
+      "feature": "seller_rating",
+      "corr_with_label": -0.216095662930738
+    },
+    {
+      "feature": "backlog_x_cancel_rate",
+      "corr_with_label": 0.14799862310031503
+    },
+    {
+      "feature": "night_x_high_risk",
+      "corr_with_label": 0.14611321517238868
+    },
+    {
+      "feature": "seller_recent_cancel_7d",
+      "corr_with_label": 0.12167178195741674
+    },
+    {
+      "feature": "seller_avg_ship_hours_all",
+      "corr_with_label": 0.09111430713184338
+    },
+    {
+      "feature": "seller_open_backlog",
+      "corr_with_label": 0.08780002273103413
+    },
+    {
+      "feature": "gmv_x_backlog",
+      "corr_with_label": 0.08299440637059001
+    },
+    {
+      "feature": "is_night",
+      "corr_with_label": 0.07614497304633427
+    },
+    {
+      "feature": "seller_avg_ship_hours_90d",
+      "corr_with_label": 0.07061262880044261
+    },
+    {
+      "feature": "seller_orders_90d",
+      "corr_with_label": 0.06627191316086188
+    },
+    {
+      "feature": "log_gmv",
+      "corr_with_label": 0.06451036240963172
+    },
+    {
+      "feature": "seller_orders_30d",
+      "corr_with_label": 0.06351907902009434
+    },
+    {
+      "feature": "seller_orders_all",
+      "corr_with_label": 0.05804558716872576
+    },
+    {
+      "feature": "seller_orders_7d",
+      "corr_with_label": 0.056184674568174255
+    },
+    {
+      "feature": "seller_gmv_90d",
+      "corr_with_label": 0.04599911214880721
+    },
+    {
+      "feature": "seller_p90_ship_hours_90d",
+      "corr_with_label": 0.04562755008992143
+    },
+    {
+      "feature": "promo_x_backlog",
+      "corr_with_label": 0.030486866514426236
+    }
+  ]
+}

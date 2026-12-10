@@ -1,0 +1,156 @@
+{
+  "top_features_gain": [
+    {
+      "feature": "seller_type",
+      "gain_share": 0.1612920363457858
+    },
+    {
+      "feature": "seller_rating",
+      "gain_share": 0.10398897303832104
+    },
+    {
+      "feature": "seller_cancel_rate_90d",
+      "gain_share": 0.08076784187813536
+    },
+    {
+      "feature": "log_gmv",
+      "gain_share": 0.05577101058062267
+    },
+    {
+      "feature": "seller_cancel_rate_all",
+      "gain_share": 0.04983229854970129
+    },
+    {
+      "feature": "seller_tenure_days",
+      "gain_share": 0.044549121981292385
+    },
+    {
+      "feature": "seller_days_since_last_order",
+      "gain_share": 0.04294478341896401
+    },
+    {
+      "feature": "listing_age_days",
+      "gain_share": 0.04048920401598423
+    },
+    {
+      "feature": "price_ratio_category",
+      "gain_share": 0.03889831644130671
+    },
+    {
+      "feature": "buyer_account_age_days",
+      "gain_share": 0.03764708871220177
+    }
+  ],
+  "top_features_shap": [
+    {
+      "feature": "seller_type",
+      "mean_abs_shap": 0.6449943714603625
+    },
+    {
+      "feature": "product_category",
+      "mean_abs_shap": 0.20111423741254528
+    },
+    {
+      "feature": "seller_rating",
+      "mean_abs_shap": 0.1808106827822195
+    },
+    {
+      "feature": "seller_cancel_rate_90d",
+      "mean_abs_shap": 0.09895109194246794
+    },
+    {
+      "feature": "seller_avg_ship_hours_90d",
+      "mean_abs_shap": 0.09044606421000095
+    },
+    {
+      "feature": "log_gmv",
+      "mean_abs_shap": 0.08887842287449989
+    },
+    {
+      "feature": "is_night",
+      "mean_abs_shap": 0.08524211296546456
+    },
+    {
+      "feature": "order_hour",
+      "mean_abs_shap": 0.08303907727682097
+    },
+    {
+      "feature": "seller_level",
+      "mean_abs_shap": 0.08116796712659437
+    },
+    {
+      "feature": "item_condition",
+      "mean_abs_shap": 0.0739718769490082
+    }
+  ],
+  "top3_for_action": [
+    "seller_type",
+    "product_category",
+    "seller_rating"
+  ],
+  "local_examples": {
+    "高风险": {
+      "predicted_probability": 0.9458225300313108,
+      "top_drivers": [
+        {
+          "feature": "seller_cancel_rate_90d",
+          "value": 0.4609492703419001,
+          "shap": 2.3678888385415107
+        },
+        {
+          "feature": "seller_cancel_rate_all",
+          "value": 0.4609492703419001,
+          "shap": 1.1909923427014681
+        },
+        {
+          "feature": "backlog_x_cancel_rate",
+          "value": 0.9218985406838002,
+          "shap": 0.4028323718582254
+        },
+        {
+          "feature": "seller_cancel_cnt_90d",
+          "value": 7.0,
+          "shap": 0.32098222883830424
+        },
+        {
+          "feature": "product_category",
+          "value": "潮鞋",
+          "shap": 0.17672753915242492
+        }
+      ]
+    },
+    "低风险": {
+      "predicted_probability": 0.002150137793525118,
+      "top_drivers": [
+        {
+          "feature": "seller_type",
+          "value": "专业卖家",
+          "shap": -1.1338147533655947
+        },
+        {
+          "feature": "listing_age_days",
+          "value": 10,
+          "shap": -0.27175522351163145
+        },
+        {
+          "feature": "product_category",
+          "value": "数码3C",
+          "shap": -0.26959310554541965
+        },
+        {
+          "feature": "seller_level",
+          "value": "金牌",
+          "shap": -0.22857621977995
+        },
+        {
+          "feature": "seller_avg_ship_hours_90d",
+          "value": 12.221373948796296,
+          "shap": -0.1894398786340346
+        }
+      ]
+    }
+  },
+  "shap_sample_size": 3000,
+  "mean_pred": 0.0860104203321433,
+  "observed_rate": 0.09455252918287937
+}

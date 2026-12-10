@@ -1,0 +1,495 @@
+{
+  "test_months": 2.9566360052562417,
+  "test_monthly_orders": 1738.4622222222222,
+  "base_rate": 0.09455252918287937,
+  "avg_gmv": 792.9943774319065,
+  "monthly_orders_assumption": 1717.0,
+  "intervention_effectiveness": 0.3,
+  "breakeven_effectiveness": 0.0023232118149138226,
+  "value_table": [
+    {
+      "capacity": 0.05,
+      "targeted_per_month": 85.85000000000001,
+      "precision": 0.49416342412451364,
+      "lift": 5.226337448559671,
+      "cancels_hit_per_month": 42.4239299610895,
+      "cancels_avoided_per_month": 12.72717898832685,
+      "gmv_saved_per_month": 10092.581378312692,
+      "gmv_saved_per_year": 121110.9765397523,
+      "gmv_incremental_vs_random_per_year": 97937.77394198868,
+      "commission_saved_per_year": 7266.658592385138,
+      "reminder_cost_per_year": 41.208000000000006,
+      "net_contribution_per_year": 7225.450592385138,
+      "seller_deposit_waived_per_year": 12218.091828793775,
+      "roi_multiple": 176.34096758845703
+    },
+    {
+      "capacity": 0.1,
+      "targeted_per_month": 171.70000000000002,
+      "precision": 0.36186770428015563,
+      "lift": 3.8271604938271606,
+      "cancels_hit_per_month": 62.132684824902725,
+      "cancels_avoided_per_month": 18.639805447470817,
+      "gmv_saved_per_month": 14781.26091626898,
+      "gmv_saved_per_year": 177375.13099522778,
+      "gmv_incremental_vs_random_per_year": 131028.7257997005,
+      "commission_saved_per_year": 10642.507859713665,
+      "reminder_cost_per_year": 82.41600000000001,
+      "net_contribution_per_year": 10560.091859713664,
+      "seller_deposit_waived_per_year": 17894.213229571986,
+      "roi_multiple": 129.13157469075986
+    },
+    {
+      "capacity": 0.2,
+      "targeted_per_month": 343.40000000000003,
+      "precision": 0.26750972762645914,
+      "lift": 2.8292181069958846,
+      "cancels_hit_per_month": 91.86284046692607,
+      "cancels_avoided_per_month": 27.55885214007782,
+      "gmv_saved_per_month": 21854.014795558975,
+      "gmv_saved_per_year": 262248.1775467077,
+      "gmv_incremental_vs_random_per_year": 169555.36715565322,
+      "commission_saved_per_year": 15734.89065280246,
+      "reminder_cost_per_year": 164.83200000000002,
+      "net_contribution_per_year": 15570.058652802458,
+      "seller_deposit_waived_per_year": 26456.49805447471,
+      "roi_multiple": 95.46016946225525
+    },
+    {
+      "capacity": 0.3,
+      "targeted_per_month": 515.1,
+      "precision": 0.22503242542153049,
+      "lift": 2.3799725651577504,
+      "cancels_hit_per_month": 115.91420233463036,
+      "cancels_avoided_per_month": 34.77426070038911,
+      "gmv_saved_per_month": 27575.793214759873,
+      "gmv_saved_per_year": 330909.51857711846,
+      "gmv_incremental_vs_random_per_year": 191870.30299053676,
+      "commission_saved_per_year": 19854.57111462711,
+      "reminder_cost_per_year": 247.24800000000005,
+      "net_contribution_per_year": 19607.323114627106,
+      "seller_deposit_waived_per_year": 33383.290272373546,
+      "roi_multiple": 80.30225164461231
+    },
+    {
+      "capacity": 0.5,
+      "targeted_per_month": 858.5,
+      "precision": 0.16186770428015565,
+      "lift": 1.711934156378601,
+      "cancels_hit_per_month": 138.96342412451364,
+      "cancels_avoided_per_month": 41.68902723735409,
+      "gmv_saved_per_month": 33059.1641998274,
+      "gmv_saved_per_year": 396709.9703979288,
+      "gmv_incremental_vs_random_per_year": 164977.94442029254,
+      "commission_saved_per_year": 23802.598223875728,
+      "reminder_cost_per_year": 412.08000000000004,
+      "net_contribution_per_year": 23390.518223875726,
+      "seller_deposit_waived_per_year": 40021.46614785992,
+      "roi_multiple": 57.76208072188829
+    }
+  ],
+  "strategy_comparison": [
+    {
+      "strategy": "模型（LightGBM）",
+      "capacity": 0.05,
+      "k": 257,
+      "captured": 127,
+      "precision": 0.49416342412451364,
+      "recall": 0.2613168724279835,
+      "lift": 5.226337448559671,
+      "threshold": 0.2877762555967104
+    },
+    {
+      "strategy": "模型（LightGBM）",
+      "capacity": 0.1,
+      "k": 514,
+      "captured": 186,
+      "precision": 0.36186770428015563,
+      "recall": 0.38271604938271603,
+      "lift": 3.8271604938271606,
+      "threshold": 0.2030381648471085
+    },
+    {
+      "strategy": "模型（LightGBM）",
+      "capacity": 0.2,
+      "k": 1028,
+      "captured": 275,
+      "precision": 0.26750972762645914,
+      "recall": 0.565843621399177,
+      "lift": 2.8292181069958846,
+      "threshold": 0.1231004288062774
+    },
+    {
+      "strategy": "模型（LightGBM）",
+      "capacity": 0.3,
+      "k": 1542,
+      "captured": 347,
+      "precision": 0.22503242542153049,
+      "recall": 0.7139917695473251,
+      "lift": 2.3799725651577504,
+      "threshold": 0.0837245411503773
+    },
+    {
+      "strategy": "模型（LightGBM）",
+      "capacity": 0.5,
+      "k": 2570,
+      "captured": 416,
+      "precision": 0.16186770428015565,
+      "recall": 0.8559670781893004,
+      "lift": 1.711934156378601,
+      "threshold": 0.0472666454201229
+    },
+    {
+      "strategy": "规则：卖家历史取消率",
+      "capacity": 0.05,
+      "k": 257,
+      "captured": 127,
+      "precision": 0.49416342412451364,
+      "recall": 0.2613168724279835,
+      "lift": 5.226337448559671,
+      "threshold": 0.1668316232830765
+    },
+    {
+      "strategy": "规则：卖家历史取消率",
+      "capacity": 0.1,
+      "k": 514,
+      "captured": 157,
+      "precision": 0.30544747081712065,
+      "recall": 0.3230452674897119,
+      "lift": 3.2304526748971196,
+      "threshold": 0.1147585997382688
+    },
+    {
+      "strategy": "规则：卖家历史取消率",
+      "capacity": 0.2,
+      "k": 1028,
+      "captured": 203,
+      "precision": 0.19747081712062256,
+      "recall": 0.4176954732510288,
+      "lift": 2.088477366255144,
+      "threshold": 0.0836137595812301
+    },
+    {
+      "strategy": "规则：卖家历史取消率",
+      "capacity": 0.3,
+      "k": 1542,
+      "captured": 247,
+      "precision": 0.1601815823605707,
+      "recall": 0.5082304526748971,
+      "lift": 1.6941015089163238,
+      "threshold": 0.0836137595812301
+    },
+    {
+      "strategy": "规则：卖家历史取消率",
+      "capacity": 0.5,
+      "k": 2570,
+      "captured": 350,
+      "precision": 0.13618677042801555,
+      "recall": 0.720164609053498,
+      "lift": 1.4403292181069958,
+      "threshold": 0.0836137595812301
+    },
+    {
+      "strategy": "规则：在手积压单量",
+      "capacity": 0.05,
+      "k": 257,
+      "captured": 59,
+      "precision": 0.22957198443579765,
+      "recall": 0.12139917695473251,
+      "lift": 2.42798353909465,
+      "threshold": 1.0
+    },
+    {
+      "strategy": "规则：在手积压单量",
+      "capacity": 0.1,
+      "k": 514,
+      "captured": 89,
+      "precision": 0.17315175097276264,
+      "recall": 0.1831275720164609,
+      "lift": 1.831275720164609,
+      "threshold": 0.0
+    },
+    {
+      "strategy": "规则：在手积压单量",
+      "capacity": 0.2,
+      "k": 1028,
+      "captured": 131,
+      "precision": 0.12743190661478598,
+      "recall": 0.26954732510288065,
+      "lift": 1.3477366255144032,
+      "threshold": 0.0
+    },
+    {
+      "strategy": "规则：在手积压单量",
+      "capacity": 0.3,
+      "k": 1542,
+      "captured": 171,
+      "precision": 0.11089494163424124,
+      "recall": 0.35185185185185186,
+      "lift": 1.1728395061728394,
+      "threshold": 0.0
+    },
+    {
+      "strategy": "规则：在手积压单量",
+      "capacity": 0.5,
+      "k": 2570,
+      "captured": 247,
+      "precision": 0.09610894941634242,
+      "recall": 0.5082304526748971,
+      "lift": 1.0164609053497944,
+      "threshold": 0.0
+    },
+    {
+      "strategy": "规则：两者排名平均",
+      "capacity": 0.05,
+      "k": 257,
+      "captured": 120,
+      "precision": 0.4669260700389105,
+      "recall": 0.24691358024691357,
+      "lift": 4.938271604938272,
+      "threshold": 3679.0
+    },
+    {
+      "strategy": "规则：两者排名平均",
+      "capacity": 0.1,
+      "k": 514,
+      "captured": 158,
+      "precision": 0.30739299610894943,
+      "recall": 0.32510288065843623,
+      "lift": 3.251028806584362,
+      "threshold": 3557.5
+    },
+    {
+      "strategy": "规则：两者排名平均",
+      "capacity": 0.2,
+      "k": 1028,
+      "captured": 212,
+      "precision": 0.20622568093385213,
+      "recall": 0.43621399176954734,
+      "lift": 2.1810699588477367,
+      "threshold": 2981.5
+    },
+    {
+      "strategy": "规则：两者排名平均",
+      "capacity": 0.3,
+      "k": 1542,
+      "captured": 253,
+      "precision": 0.16407263294422827,
+      "recall": 0.5205761316872428,
+      "lift": 1.7352537722908095,
+      "threshold": 2981.5
+    },
+    {
+      "strategy": "规则：两者排名平均",
+      "capacity": 0.5,
+      "k": 2570,
+      "captured": 351,
+      "precision": 0.1365758754863813,
+      "recall": 0.7222222222222222,
+      "lift": 1.4444444444444444,
+      "threshold": 2981.5
+    },
+    {
+      "strategy": "随机（现状）",
+      "capacity": 0.05,
+      "k": 257,
+      "captured": 17,
+      "precision": 0.06614785992217899,
+      "recall": 0.03497942386831276,
+      "lift": 0.6995884773662552,
+      "threshold": 0.9488431070057841
+    },
+    {
+      "strategy": "随机（现状）",
+      "capacity": 0.1,
+      "k": 514,
+      "captured": 46,
+      "precision": 0.08949416342412451,
+      "recall": 0.09465020576131687,
+      "lift": 0.9465020576131687,
+      "threshold": 0.8970333988966253
+    },
+    {
+      "strategy": "随机（现状）",
+      "capacity": 0.2,
+      "k": 1028,
+      "captured": 91,
+      "precision": 0.08852140077821012,
+      "recall": 0.18724279835390947,
+      "lift": 0.9362139917695474,
+      "threshold": 0.7972621922722275
+    },
+    {
+      "strategy": "随机（现状）",
+      "capacity": 0.3,
+      "k": 1542,
+      "captured": 143,
+      "precision": 0.0927367055771725,
+      "recall": 0.294238683127572,
+      "lift": 0.9807956104252401,
+      "threshold": 0.6927715692549965
+    },
+    {
+      "strategy": "随机（现状）",
+      "capacity": 0.5,
+      "k": 2570,
+      "captured": 231,
+      "precision": 0.08988326848249027,
+      "recall": 0.47530864197530864,
+      "lift": 0.9506172839506173,
+      "threshold": 0.4916103342974544
+    }
+  ],
+  "sensitivity": [
+    {
+      "effectiveness": 0.1,
+      "capacity": 0.05,
+      "cancels_avoided_per_month": 4.24239299610895,
+      "gmv_saved_per_year": 40370.32551325077
+    },
+    {
+      "effectiveness": 0.1,
+      "capacity": 0.1,
+      "cancels_avoided_per_month": 6.213268482490273,
+      "gmv_saved_per_year": 59125.04366507593
+    },
+    {
+      "effectiveness": 0.1,
+      "capacity": 0.2,
+      "cancels_avoided_per_month": 9.186284046692608,
+      "gmv_saved_per_year": 87416.05918223591
+    },
+    {
+      "effectiveness": 0.1,
+      "capacity": 0.3,
+      "cancels_avoided_per_month": 11.591420233463037,
+      "gmv_saved_per_year": 110303.1728590395
+    },
+    {
+      "effectiveness": 0.1,
+      "capacity": 0.5,
+      "cancels_avoided_per_month": 13.896342412451364,
+      "gmv_saved_per_year": 132236.6567993096
+    },
+    {
+      "effectiveness": 0.2,
+      "capacity": 0.05,
+      "cancels_avoided_per_month": 8.4847859922179,
+      "gmv_saved_per_year": 80740.65102650154
+    },
+    {
+      "effectiveness": 0.2,
+      "capacity": 0.1,
+      "cancels_avoided_per_month": 12.426536964980546,
+      "gmv_saved_per_year": 118250.08733015186
+    },
+    {
+      "effectiveness": 0.2,
+      "capacity": 0.2,
+      "cancels_avoided_per_month": 18.372568093385215,
+      "gmv_saved_per_year": 174832.11836447183
+    },
+    {
+      "effectiveness": 0.2,
+      "capacity": 0.3,
+      "cancels_avoided_per_month": 23.182840466926073,
+      "gmv_saved_per_year": 220606.345718079
+    },
+    {
+      "effectiveness": 0.2,
+      "capacity": 0.5,
+      "cancels_avoided_per_month": 27.79268482490273,
+      "gmv_saved_per_year": 264473.3135986192
+    },
+    {
+      "effectiveness": 0.3,
+      "capacity": 0.05,
+      "cancels_avoided_per_month": 12.72717898832685,
+      "gmv_saved_per_year": 121110.9765397523
+    },
+    {
+      "effectiveness": 0.3,
+      "capacity": 0.1,
+      "cancels_avoided_per_month": 18.639805447470817,
+      "gmv_saved_per_year": 177375.13099522778
+    },
+    {
+      "effectiveness": 0.3,
+      "capacity": 0.2,
+      "cancels_avoided_per_month": 27.55885214007782,
+      "gmv_saved_per_year": 262248.1775467077
+    },
+    {
+      "effectiveness": 0.3,
+      "capacity": 0.3,
+      "cancels_avoided_per_month": 34.77426070038911,
+      "gmv_saved_per_year": 330909.51857711846
+    },
+    {
+      "effectiveness": 0.3,
+      "capacity": 0.5,
+      "cancels_avoided_per_month": 41.68902723735409,
+      "gmv_saved_per_year": 396709.9703979288
+    },
+    {
+      "effectiveness": 0.4,
+      "capacity": 0.05,
+      "cancels_avoided_per_month": 16.9695719844358,
+      "gmv_saved_per_year": 161481.30205300308
+    },
+    {
+      "effectiveness": 0.4,
+      "capacity": 0.1,
+      "cancels_avoided_per_month": 24.85307392996109,
+      "gmv_saved_per_year": 236500.17466030372
+    },
+    {
+      "effectiveness": 0.4,
+      "capacity": 0.2,
+      "cancels_avoided_per_month": 36.74513618677043,
+      "gmv_saved_per_year": 349664.23672894365
+    },
+    {
+      "effectiveness": 0.4,
+      "capacity": 0.3,
+      "cancels_avoided_per_month": 46.36568093385215,
+      "gmv_saved_per_year": 441212.691436158
+    },
+    {
+      "effectiveness": 0.4,
+      "capacity": 0.5,
+      "cancels_avoided_per_month": 55.58536964980546,
+      "gmv_saved_per_year": 528946.6271972384
+    },
+    {
+      "effectiveness": 0.5,
+      "capacity": 0.05,
+      "cancels_avoided_per_month": 21.21196498054475,
+      "gmv_saved_per_year": 201851.62756625385
+    },
+    {
+      "effectiveness": 0.5,
+      "capacity": 0.1,
+      "cancels_avoided_per_month": 31.066342412451363,
+      "gmv_saved_per_year": 295625.21832537965
+    },
+    {
+      "effectiveness": 0.5,
+      "capacity": 0.2,
+      "cancels_avoided_per_month": 45.93142023346304,
+      "gmv_saved_per_year": 437080.2959111795
+    },
+    {
+      "effectiveness": 0.5,
+      "capacity": 0.3,
+      "cancels_avoided_per_month": 57.95710116731518,
+      "gmv_saved_per_year": 551515.8642951974
+    },
+    {
+      "effectiveness": 0.5,
+      "capacity": 0.5,
+      "cancels_avoided_per_month": 69.48171206225682,
+      "gmv_saved_per_year": 661183.283996548
+    }
+  ]
+}
