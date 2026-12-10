@@ -1,0 +1,54 @@
+# =============================================================================
+# 项目全局配置：所有"可调假设"集中在此，避免散落在代码里
+# 业务假设与模型代码解耦，修改口径只需改这里
+# =============================================================================
+
+project:
+  name: late_shipment_cancel
+  seed: 42
+  # ---- 仿真数据规模：对齐业务方给的"月均 1717 单"，跑 18 个月 ----
+  n_sellers: 2600
+  n_orders: 30906          # 1717 * 18
+  start_date: "2024-01-01"
+  end_date: "2025-06-30"
+
+target:
+  # 卖家发货时限（小时）。常规 72h；大促平台延长到 96h；春节 120h
+  deadline_hours_default: 72
+  deadline_hours_promo: 96
+  deadline_hours_cny: 120
+  # 结果判定缓冲：支付后 deadline + grace 小时，结果才算"落定"
+  # （用于右删失剔除 & PIT 特征可用性）
+  resolution_grace_hours: 24
+
+split:
+  # 按时间切分，绝不随机切
+  train_end: "2025-01-31"
+  valid_end: "2025-03-31"
+  # test = 2025-04-01 ~ 2025-06-30
+
+model:
+  cv_splits: 5
+  n_iter_search: 20
+  random_state: 42
+  # 进入最终对比的模型
+  include_xgboost: true
+
+business:
+  # ---- 业务测算假设（都可能被业务方挑战，所以单独列出并做敏感性分析）----
+  monthly_orders: 1717          # 月均待发货订单基数
+  avg_gmv: null                 # 单均 GMV（元）；null = 使用测试集实际均值（推荐）
+  take_rate: 0.06               # 平台佣金率
+  deposit_penalty: 80.0         # 单笔超时取消对卖家的保证金扣罚（元，计入平台侧收益口径时可选）
+  reminder_cost: 0.04           # 单次提醒成本（推送+短信混合，元）
+  intervention_effectiveness: 0.30   # 被提醒的高风险订单，取消率相对下降幅度
+  capacity_ratios: [0.05, 0.10, 0.20, 0.30, 0.50]   # 运营可覆盖的 top-K 比例
+  sensitivity_effectiveness: [0.10, 0.20, 0.30, 0.40, 0.50]
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  models: models
+  reports: reports
+  figures: reports/figures

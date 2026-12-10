@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# 数据与模型产物（可按需保留小体积的 processed 样本）
+data/raw/*.csv
+data/interim/
+data/processed/*.csv
+models/*.joblib
+
+# 报告图可以提交，正文与 json 也可以提交
+!reports/figures/.gitkeep
