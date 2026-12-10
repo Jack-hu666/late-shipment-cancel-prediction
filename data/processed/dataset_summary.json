@@ -1,0 +1,17 @@
+{
+  "n_orders": 29391,
+  "positive_rate": 0.08682930148684971,
+  "n_features": 46,
+  "n_numeric": 40,
+  "n_categorical": 6,
+  "split_sizes": {
+    "train": 21396,
+    "valid": 2855,
+    "test": 5140
+  },
+  "split_positive_rates": {
+    "train": 0.08361375958123014,
+    "valid": 0.09702276707530648,
+    "test": 0.09455252918287937
+  }
+}
